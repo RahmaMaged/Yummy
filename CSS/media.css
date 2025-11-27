@@ -1,0 +1,25 @@
+/*   Breakpoints    */
+
+/* XS -> ex : smart watches*/
+@media all and (width < 640px) {
+}
+
+/* S -> ex : smart phones*/
+@media all and (640px <= width < 768px) {
+}
+
+/* MD -> ex : ipad , mac 13 inch*/
+@media all and (768px <= width < 1024px) {
+}
+
+/* LG -> ex : laptop*/
+@media all and (1024px <= width < 1280px) {
+}
+
+/* XL -> */
+@media all and (1280px <= width < 1536px) {
+}
+
+/* XXL -> ex : smart tv*/
+@media all and (1536px <= width) {
+}

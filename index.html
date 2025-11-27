@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yummy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poetsen+One&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="CSS/all.min.css" />
+    <link rel="stylesheet" href="CSS/bootstrap.min.css" />
+    <link rel="stylesheet" href="CSS/index.css" />
+  </head>
+
+  <body>
+    <div class="screen d-flex position-relative">
+      <div id="sideNav" class="side-nav d-flex">
+        <div
+          id="navList"
+          class="side-nav-list p-5 d-flex flex-column justify-content-between"
+        >
+          <div class="links">
+            <ul class="list-unstyled">
+              <li class="py-2">
+                <button id="search" class="border-0 bg-black text-white">
+                  Search
+                </button>
+              </li>
+              <li class="py-2">
+                <button id="categories" class="border-0 bg-black text-white">
+                  Categories
+                </button>
+              </li>
+              <li class="py-2">
+                <button id="area" class="border-0 bg-black text-white">
+                  Area
+                </button>
+              </li>
+              <li class="py-2">
+                <button id="ingredients" class="border-0 bg-black text-white">
+                  Ingredients
+                </button>
+              </li>
+              <li class="py-2">
+                <button id="contactUs" class="border-0 bg-black text-white">
+                  Contact Us
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <div class="navList-footer">
+            <ul class="list-unstyled d-flex">
+              <li><i class="fa-brands fa-facebook"></i></li>
+              <li><i class="fa-brands fa-twitter"></i></li>
+              <li><i class="fa-solid fa-globe"></i></li>
+            </ul>
+            <p>Copyright Â© 2019 All Rights Reserved.</p>
+          </div>
+        </div>
+        <div
+          class="side-nav-header d-flex flex-column justify-content-between align-items-center"
+        >
+          <div class="icon-image">
+            <img src="./images/logo.png" alt="" class="d-block w-100" />
+          </div>
+          <button id="nav-btn" class="btn">
+            <i id="nav-btn-icon" class="fa-solid fa-bars"></i>
+          </button>
+          <div class="footer">
+            <ul class="list-unstyled">
+              <li><i class="fa-solid fa-globe"></i></li>
+              <li><i class="fa-solid fa-share-nodes"></i></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="main bg-black px-5">
+        <div id="searchBoxes" class="searchBoxes w-100 d-none">
+          <div class="container">
+            <div class="row p-4 d-flex">
+              <div class="col-md-6">
+                <input
+                  type="search"
+                  id="searchByName"
+                  name="searchByName"
+                  placeholder="Search By Name"
+                  class="form-control p-2 w-100 border-white rounded-2 bg-black text-white"
+                />
+              </div>
+
+              <div class="col-md-6">
+                <input
+                  type="search"
+                  id="searchByFirstLetter"
+                  name="searchByFirstLetter"
+                  placeholder="Search By First Letter"
+                  class="form-control p-2 w-100 border-white rounded-2 bg-black text-white"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          id="loading"
+          class="loading d-none justify-content-center align-items-center"
+        >
+          <span class="loader"></span>
+        </div>
+
+        <div id="content" class="content p-5">
+          <div id="row" class="row g-4"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="JS/bootstrap.bundle.min.js"></script>
+    <script src="JS/index.js"></script>
+  </body>
+</html>
